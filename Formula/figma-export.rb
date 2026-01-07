@@ -4,9 +4,9 @@
 class FigmaExport < Formula
   desc "Export colors, typography, icons and images from Figma to Xcode/Android (with rate limiting support)"
   homepage "https://github.com/Wishew/figma-export"
-  url "https://github.com/Wishew/figma-export/releases/download/0.38.3-wishew/figma-export.zip"
-  sha256 "3c035af86565d1ebc4b1dfbc4e024426cde45f9cfee8da97a3741be745fbe574"
-  version "0.38.3-wishew"
+  url "https://github.com/Wishew/figma-export/releases/download/0.38.4-wishew/figma-export.zip"
+  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  version "0.38.4-wishew"
 
   def install
     bin.install "Release/figma-export"
